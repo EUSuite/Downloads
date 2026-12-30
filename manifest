@@ -1,0 +1,134 @@
+97f2a22cf0bc95e65c8bf6ee2ba3360117fbd608db5d4c3c9f1ac22b488c9c3a140728fc7a974c4e4136d7a737f47fc5c84b103ef012428ee78fba443cee915f
+{
+ "serial": 1,
+ "made": "2026-12-30",
+ "stable": [],
+ "early": [
+  {
+   "id": "grammar-da",
+   "version": "401fea09",
+   "system": "any",
+   "from": "grammar-da-401fea09",
+   "file": "grammar-da-401fea09.pack",
+   "size": 422024,
+   "sha256": "401fea09d5eff3c29b9a50ba76c2273b79d2c2d36f31a101acda0b3915deab84"
+  },
+  {
+   "id": "grammar-en",
+   "version": "e4ad147a",
+   "system": "linux-x64",
+   "from": "grammar-en-e4ad147a",
+   "file": "grammar-en-linux-e4ad147a.pack",
+   "size": 11751415,
+   "sha256": "e4ad147a0c044475b10ab80fc35f98814aeacd7dd21fe21bcc6da031f554d0ff"
+  },
+  {
+   "id": "grammar-en",
+   "version": "af952058",
+   "system": "mac-arm64",
+   "from": "grammar-en-af952058",
+   "file": "grammar-en-macos-af952058.pack",
+   "size": 11260078,
+   "sha256": "af952058cda9d982d2280f9871c6d5a091d9037bcd90865e410302130c936394"
+  },
+  {
+   "id": "grammar-en",
+   "version": "8e5a7ff3",
+   "system": "windows-x64",
+   "from": "grammar-en-8e5a7ff3",
+   "file": "grammar-en-windows-8e5a7ff3.pack",
+   "size": 17955875,
+   "sha256": "8e5a7ff349203d827ac9713c8fec7f3697d1d257ec1698216103b9e7a7474d80"
+  },
+  {
+   "id": "installer",
+   "version": "0.3.0",
+   "system": "linux-x64",
+   "from": "installer-0.3.0",
+   "file": "eusuite-installer-0.3.0-linux-amd64.tar.gz",
+   "size": 2147502,
+   "sha256": "d865ec156c0d1146f346b2470883475cc06c7e78d5b3aceb2dfec6f039493261"
+  },
+  {
+   "id": "installer",
+   "version": "0.3.0",
+   "system": "mac-arm64",
+   "from": "installer-0.3.0",
+   "file": "EUSuite-Installer-0.3.0-mac-arm64.dmg",
+   "size": 5677671,
+   "sha256": "03a09a8c15058d48e7a1f8f2e230b2e400468a653163077c6fe557de5c9822e3"
+  },
+  {
+   "id": "installer",
+   "version": "0.3.0",
+   "system": "windows-x64",
+   "from": "installer-0.3.0",
+   "file": "EUSuite-Setup-0.3.0.exe",
+   "size": 1016090,
+   "sha256": "57bf876826bc483696e1f5f0cdabad6d360596f8c7e6db8cf4553e3c03f7ae82"
+  },
+  {
+   "id": "podium",
+   "version": "0.3.0",
+   "system": "mac-arm64",
+   "from": "podium-0.3.0",
+   "file": "Podium-0.3.0-mac-arm64.dmg",
+   "size": 24526035,
+   "sha256": "4c47f321eacacd27f55e95cce79ef81890a108f089bce17b255ccb0db269b3f1"
+  },
+  {
+   "id": "podium",
+   "version": "0.3.0",
+   "system": "windows-x64",
+   "from": "podium-0.3.0",
+   "file": "Podium-0.3.0-windows-x64.exe",
+   "size": 15907840,
+   "sha256": "cf28f5c838e1e5f6dcbb8154caf8c5e8d3c888ca6c4723c4b195a6b04c2359aa"
+  },
+  {
+   "id": "scriptum",
+   "version": "0.3.0",
+   "system": "linux-x64",
+   "from": "scriptum-0.3.0",
+   "file": "scriptum-0.3.0-linux-amd64.tar.gz",
+   "size": 22150620,
+   "sha256": "68a262de525104fb37f605391fe814e6d4cea3fb50ce8b75d90366de45e4dcae"
+  },
+  {
+   "id": "scriptum",
+   "version": "0.3.0",
+   "system": "mac-arm64",
+   "from": "scriptum-0.3.0",
+   "file": "Scriptum-0.3.0-mac-arm64.dmg",
+   "size": 19779555,
+   "sha256": "4455d43537efce1a6a71daa18b15f76a68fa3c73702668ac3f12df2ba09f8bcd"
+  },
+  {
+   "id": "scriptum",
+   "version": "0.3.0",
+   "system": "windows-x64",
+   "from": "scriptum-0.3.0",
+   "file": "Scriptum-0.3.0-windows-x64.exe",
+   "size": 17532416,
+   "sha256": "44a347716775f88d040e90d7743d40928a23e5f809249201d28c4e9aff031735"
+  },
+  {
+   "id": "translate-da",
+   "version": "193149f5",
+   "system": "any",
+   "from": "translate-da-193149f5",
+   "file": "translate-da-193149f5.pack",
+   "size": 29204429,
+   "sha256": "193149f5484155a119f1ce5c82ea87aacd715c020f5a1768e795cd997ae64968"
+  },
+  {
+   "id": "translate-de",
+   "version": "49699fea",
+   "system": "any",
+   "from": "translate-de-49699fea",
+   "file": "translate-de-49699fea.pack",
+   "size": 49857599,
+   "sha256": "49699fea9926e5414722c7fdedd26103c63c023320cdafc96c844756dc21115b"
+  }
+ ]
+}
