@@ -1,6 +1,6 @@
-97f2a22cf0bc95e65c8bf6ee2ba3360117fbd608db5d4c3c9f1ac22b488c9c3a140728fc7a974c4e4136d7a737f47fc5c84b103ef012428ee78fba443cee915f
+248dfa68820544d172c0e0768ce534492c3204c21f29fbddf02e925c0db7ec0fddffdd92162f8a702dce2b8748e765cef916a5f1af0df2025582c16ffc9c313b
 {
- "serial": 1,
+ "serial": 2,
  "made": "2026-12-30",
  "stable": [],
  "early": [
@@ -66,6 +66,15 @@
    "file": "EUSuite-Setup-0.3.0.exe",
    "size": 1016090,
    "sha256": "57bf876826bc483696e1f5f0cdabad6d360596f8c7e6db8cf4553e3c03f7ae82"
+  },
+  {
+   "id": "podium",
+   "version": "0.3.0",
+   "system": "linux-x64",
+   "from": "podium-0.3.0",
+   "file": "podium-0.3.0-linux-amd64.tar.gz",
+   "size": 19767183,
+   "sha256": "418070c36c65c99b0b9968259036b59f10211f3bde0f147edcba22d88fd8ec5c"
   },
   {
    "id": "podium",
