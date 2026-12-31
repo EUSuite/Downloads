@@ -1,7 +1,7 @@
-9b8f2d80a2746dbf68312bf2f4cde7bb1980c9173abb3ae0488ed10837dd919bb3a5161045ae9708979acdf35ef7e3486d072dda77193c977db0e5cffd7de28e
+febbeeb0fc148b51b711469f572a8c9d3ebc96b0af64e6797e8ea79cbb1c412e96b7d483cb4d5fc14cd1aafd0b488ab9a727704218da67c26ade59efbe03b9b4
 {
- "serial": 3,
- "made": "2026-12-30",
+ "serial": 4,
+ "made": "2026-12-31",
  "stable": [],
  "early": [
   {
@@ -42,30 +42,30 @@
   },
   {
    "id": "installer",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "system": "linux-x64",
-   "from": "installer-0.3.1",
-   "file": "eusuite-installer-0.3.1-linux-amd64.tar.gz",
-   "size": 2148500,
-   "sha256": "3f0ae839b233e931ad057811fcd7e65c57096d62a125f7fb4fb6d0d319334cbb"
+   "from": "installer-0.4.0",
+   "file": "eusuite-installer-0.4.0-linux-amd64.tar.gz",
+   "size": 2147996,
+   "sha256": "b140d1e7b86257cb37a6c0892e5b1a6c2928b3eb1023bca2288ec0c79a11bb74"
   },
   {
    "id": "installer",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "system": "mac-arm64",
-   "from": "installer-0.3.1",
-   "file": "EUSuite-Installer-0.3.1-mac-arm64.dmg",
-   "size": 5677957,
-   "sha256": "48e2a8515b499b57bf3768d82b4a38aeffc46e82c4207b1775a2948a8904d50f"
+   "from": "installer-0.4.0",
+   "file": "EUSuite-Installer-0.4.0-mac-arm64.dmg",
+   "size": 5678317,
+   "sha256": "7873ad1b9db652a7ea3538e8e3b427a956cff216993e65eeb5b351f69aaddcac"
   },
   {
    "id": "installer",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "system": "windows-x64",
-   "from": "installer-0.3.1",
-   "file": "EUSuite-Setup-0.3.1.exe",
-   "size": 1016398,
-   "sha256": "47eb2d0eb5f058501ce3def788a6327b029def4dc2d7c51e83bc4ef24a13faab"
+   "from": "installer-0.4.0",
+   "file": "EUSuite-Setup-0.4.0.exe",
+   "size": 1003332,
+   "sha256": "f234b6436460b3d13181dbe08c10c5c172a0faf01cdd55e4bc0c10f4d2572626"
   },
   {
    "id": "podium",
